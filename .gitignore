@@ -1,0 +1,23 @@
+# Build output and private local diagnostics
+/bin/
+/artifacts/
+/dist/
+*.pdb
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+.pi/
+.pi-lens/
+
+# Runtime data and private credentials (never part of source releases)
+settings.xml
+custom.png
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
